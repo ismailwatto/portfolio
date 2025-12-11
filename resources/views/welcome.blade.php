@@ -143,7 +143,7 @@
               <div class="skills-showcase" data-aos="fade-up" data-aos-delay="250">
                 <div class="section-tag">Core Skills</div>
                 <h3>Technical Proficiency</h3>
-              
+
                 <div class="skills-list skills-animation">
                   <div class="skill-item">
                     <div class="skill-info">
@@ -154,7 +154,7 @@
                       <div class="progress-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
                     </div>
                   </div>
-              
+
                   <div class="skill-item">
                     <div class="skill-info">
                       <span class="skill-name">HTML, CSS, & Bootstrap</span>
@@ -164,7 +164,7 @@
                       <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
                     </div>
                   </div>
-              
+
                   <div class="skill-item">
                     <div class="skill-info">
                       <span class="skill-name">MySQL & Database Management</span>
@@ -174,7 +174,7 @@
                       <div class="progress-bar" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100"></div>
                     </div>
                   </div>
-              
+
                   <div class="skill-item">
                     <div class="skill-info">
                       <span class="skill-name">GIT & Version Control</span>
@@ -213,11 +213,11 @@
           <h2>Resume</h2>
           <p>Passionate Laravel Developer with 2+ years of experience building efficient, scalable, and user-friendly web applications. Skilled in PHP, Laravel, Vue, jQuery, Ajax, and API integrations, delivering clean and maintainable code for diverse industries.</p>
         </div><!-- End Section Title -->
-      
+
         <div class="container" data-aos="fade-up" data-aos-delay="100">
-      
+
           <div class="row gy-5">
-      
+
             <!-- EXPERIENCE SECTION -->
             <div class="col-lg-6">
               <div class="experience-section">
@@ -228,9 +228,9 @@
                     <p>Hands-on experience in backend development, e-commerce systems, fleet management platforms, and custom business solutions.</p>
                   </div>
                 </div>
-      
+
                 <div class="experience-cards">
-      
+
                   <!-- JOB 1 -->
                   <div class="exp-card featured" data-aos="zoom-in" data-aos-delay="300">
                     <div class="card-header">
@@ -255,7 +255,7 @@
                       </div>
                     </div>
                   </div>
-      
+
                   <!-- JOB 2 -->
                   <div class="exp-card" data-aos="zoom-in" data-aos-delay="350">
                     <div class="card-header">
@@ -277,11 +277,11 @@
                       </div>
                     </div>
                   </div>
-      
+
                 </div>
               </div>
             </div>
-      
+
             <!-- EDUCATION SECTION -->
             <div class="col-lg-6">
               <div class="education-section">
@@ -292,10 +292,10 @@
                     <p>Strong foundation in engineering and computer science concepts with excellent academic performance.</p>
                   </div>
                 </div>
-      
+
                 <div class="education-timeline" data-aos="fade-left" data-aos-delay="300">
                   <div class="timeline-track">
-      
+
                     <!-- BS DEGREE -->
                     <div class="timeline-item">
                       <div class="timeline-marker">
@@ -315,7 +315,7 @@
                         </div>
                       </div>
                     </div>
-      
+
                     <!-- FSC -->
                     <div class="timeline-item">
                       <div class="timeline-marker">
@@ -331,7 +331,7 @@
                         <p class="description">Secured 80% marks in Pre-Engineering with excellent mathematics and physics background.</p>
                       </div>
                     </div>
-      
+
                     <!-- MATRIC -->
                     <div class="timeline-item">
                       <div class="timeline-marker">
@@ -347,19 +347,19 @@
                         <p class="description">Passed with 89% securing a strong academic base in science and mathematics.</p>
                       </div>
                     </div>
-      
+
                   </div>
                 </div>
-      
+
               </div>
             </div>
-      
+
           </div>
-      
+
         </div>
-      
+
       </section><!-- /Resume Section -->
-      
+
 
     <!-- Services Section -->
     <section id="services" class="services section">
@@ -370,11 +370,11 @@
             <h2>Services</h2>
             <p>I provide professional backend and full-stack web development services using Laravel, PHP, Vue.js, jQuery, and modern web technologies. From custom systems to API integrations and dashboards, I turn ideas into powerful digital products.</p>
         </div><!-- End Section Title -->
-        
+
         <div class="container" data-aos="fade-up" data-aos-delay="100">
-        
+
             <div class="row gy-4">
-        
+
             <!-- SERVICE 1 -->
             <div class="col-lg-3 col-md-6" data-aos="zoom-in" data-aos-delay="100">
                 <div class="service-item">
@@ -389,7 +389,7 @@
                 </a>
                 </div>
             </div>
-        
+
             <!-- SERVICE 2 (FEATURED) -->
             <div class="col-lg-3 col-md-6" data-aos="zoom-in" data-aos-delay="200">
                 <div class="service-item featured">
@@ -405,7 +405,7 @@
                 </a>
                 </div>
             </div>
-        
+
             <!-- SERVICE 3 -->
             <div class="col-lg-3 col-md-6" data-aos="zoom-in" data-aos-delay="300">
                 <div class="service-item">
@@ -420,7 +420,7 @@
                 </a>
                 </div>
             </div>
-        
+
             <!-- SERVICE 4 -->
             <div class="col-lg-3 col-md-6" data-aos="zoom-in" data-aos-delay="400">
                 <div class="service-item">
@@ -435,7 +435,7 @@
                 </a>
                 </div>
             </div>
-        
+
             <!-- SERVICE 5 -->
             <div class="col-lg-3 col-md-6" data-aos="zoom-in" data-aos-delay="100">
                 <div class="service-item">
@@ -450,7 +450,7 @@
                 </a>
                 </div>
             </div>
-        
+
             <!-- SERVICE 6 -->
             <div class="col-lg-3 col-md-6" data-aos="zoom-in" data-aos-delay="200">
                 <div class="service-item">
@@ -465,7 +465,7 @@
                 </a>
                 </div>
             </div>
-        
+
             <!-- SERVICE 7 -->
             <div class="col-lg-3 col-md-6" data-aos="zoom-in" data-aos-delay="300">
                 <div class="service-item">
@@ -480,7 +480,7 @@
                 </a>
                 </div>
             </div>
-        
+
             <!-- SERVICE 8 -->
             <div class="col-lg-3 col-md-6" data-aos="zoom-in" data-aos-delay="400">
                 <div class="service-item">
@@ -495,9 +495,9 @@
                 </a>
                 </div>
             </div>
-        
+
             </div>
-        
+
             <!-- CTA -->
             <div class="row mt-5">
             <div class="col-12" data-aos="fade-up" data-aos-delay="200">
@@ -514,10 +514,10 @@
                 </div>
             </div>
             </div>
-        
+
         </div>
-        
-    </section><!-- /Services Section -->      
+
+    </section><!-- /Services Section -->
 
     <!-- Portfolio Section -->
     <section id="portfolio" class="portfolio section">
@@ -528,9 +528,9 @@
         <h2>Portfolio</h2>
         <p>Explore some of the projects I have developed using PHP, Laravel, MySQL, Vue.js, jQuery, and Bootstrap. These include e-commerce platforms, management systems, online stores, and GPS solutions.</p>
         </div><!-- End Section Title -->
-    
+
         <div class="container" data-aos="fade-up" data-aos-delay="100">
-    
+
         <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
             <ul class="portfolio-filters isotope-filters" data-aos="fade-up" data-aos-delay="200">
             <li data-filter="*" class="filter-active">All Work</li>
@@ -539,9 +539,9 @@
             <li data-filter=".filter-education">Education</li>
             <li data-filter=".filter-management">Management Systems</li>
             </ul>
-    
+
             <div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="300">
-    
+
             <!-- AtomShop -->
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-ecommerce">
                 <div class="portfolio-card">
@@ -569,13 +569,12 @@
                     <span class="tag">MySql</span>
                     <span class="tag">GIT</span>
                     <span class="tag">JQUERY</span>
-                    <span class="tag">API</span>
                     </div>
                     <div class="project-year">2025</div>
                 </div>
                 </div>
             </div>
-    
+
             <!-- Fleet Wonder -->
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-gps">
                 <div class="portfolio-card">
@@ -602,14 +601,13 @@
                         <span class="tag">PHP</span>
                         <span class="tag">MySql</span>
                         <span class="tag">GIT</span>
-                        <span class="tag">JQUERY</span>
                         <span class="tag">API</span>
                     </div>
                     <div class="project-year">2024</div>
                 </div>
                 </div>
             </div>
-    
+
             <!-- Tarteel Quran -->
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-education">
                 <div class="portfolio-card">
@@ -642,7 +640,7 @@
                 </div>
                 </div>
             </div>
-    
+
             <!-- Smart School -->
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-management">
                 <div class="portfolio-card">
@@ -675,7 +673,7 @@
                 </div>
                 </div>
             </div>
-    
+
             <!-- ArmixTracer -->
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-gps">
                 <div class="portfolio-card">
@@ -702,14 +700,13 @@
                         <span class="tag">PHP</span>
                         <span class="tag">MySql</span>
                         <span class="tag">GIT</span>
-                        <span class="tag">JQUERY</span>
                         <span class="tag">API</span>
                     </div>
                     <div class="project-year">2024</div>
                 </div>
                 </div>
             </div>
-    
+
             <!-- Metaflex GLP -->
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-ecommerce">
                 <div class="portfolio-card">
@@ -737,17 +734,16 @@
                     <span class="tag">MySql</span>
                     <span class="tag">GIT</span>
                     <span class="tag">JQUERY</span>
-                    <span class="tag">Bootstrap</span>
                     </div>
                     <div class="project-year">2024</div>
                 </div>
                 </div>
             </div>
-    
+
             </div>
-    
+
         </div>
-    
+
         <div class="portfolio-bottom" data-aos="fade-up" data-aos-delay="400">
             <div class="row align-items-center">
             <div class="col-lg-8">
@@ -759,11 +755,11 @@
             </div>
             </div>
         </div>
-    
+
         </div>
-    
+
     </section><!-- /Portfolio Section -->
-  
+
 
     <!-- Contact Section -->
     <section id="contact" class="contact section">
